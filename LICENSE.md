@@ -1,7 +1,7 @@
 # LICENSE — Brigade (Commercial Storefront)
 
 **Author and Sole IP Owner:** Joshua Endsley Klein (ORCID `0009-0005-3361-6930`)
-**Commercial Licensor:** Triple Dog Dare LLC (EIN 41-4980815) DBA Thunk
+**Commercial Licensor:** Triple Dog Dare LLC DBA Thunk
 
 This public repository is the **commercial storefront and architecture overview** for **Brigade**.
 
